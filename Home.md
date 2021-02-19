@@ -51,7 +51,7 @@ This extension is compatible with **all AIP versions from 8.3.16** till 8.3.31 a
 
 This extension is compatible with the following DBMS servers (hosting the Analysis Service):
 
-| CAST AIP release       | CSS2 and CSS3 | Oracle | Microsoft |
+| CAST AIP release       | CSS3 and CSS4 | Oracle | Microsoft |
 | -----------------------|:----:|:------:|:--------: |
 | All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)   |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)    | 
 
@@ -59,7 +59,8 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 <a name="Configuration"></a>
 # Configuration instructions
 
-Once registered, this extension is integrated to the normal process of CAST analysis.
+Once registered, this extension is integrated to the normal process of CAST analysis.   
+However, you have to edit the blackbox files to adapt the default dummy class name and method signature to your actual custom sanitization methods.   
 
 <a name="Operation"></a>
 # Operation instructions
