@@ -119,3 +119,4 @@ none
 * Provides 6 samples blackbox files for XSS (3 rules), File Path manipulation, Http Response splitting and more, to be edited to fit the custom requirements.   
 
 ## Version 1.1.0 Release Notes
+*  Remove QR8410-for_persisted_XSS.blackbox and QR8482-for_XSS_through_API_request.blackbox because they are already managed by QR8408-for_reflected_XSS.blackbox.    
