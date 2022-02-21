@@ -44,7 +44,9 @@ The section to look for is starting with the message:
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
 
-This extension is compatible with **all AIP versions from 8.3.16** till 8.3.31 and above. 
+This extension is compatible with **all AIP versions from 8.3.15** till 8.3.42 and above. 
+Note: 8.3.15 introduces the selective sanitization mechanism: when prefixed by a metric_id, the sanitization blackbox stops the flow only for flaw searches associated to this metric_id, the other flaw searches are not affected.    
+See [8.3.15 RNs.](https://doc.castsoftware.com/display/AIPCORE/Release+Notes++-+8.3.15#ReleaseNotes8.3.15-UserInputSecurity).  
 
 <a name="SupportedDBMS"></a>
 # Supported DBMS servers
