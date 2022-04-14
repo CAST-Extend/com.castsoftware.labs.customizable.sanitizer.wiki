@@ -121,4 +121,5 @@ none
 * Provides 6 samples blackbox files for XSS (3 rules), File Path manipulation, Http Response splitting and more, to be edited to fit the custom requirements.   
 
 ## Version 1.1.0 Release Notes
-*  Remove QR8410-for_persisted_XSS.blackbox and QR8482-for_XSS_through_API_request.blackbox because they are already managed by QR8408-for_reflected_XSS.blackbox.    
+*  Removes QR8410-for_persisted_XSS.blackbox and QR8482-for_XSS_through_API_request.blackbox because they are already managed by QR8408-for_reflected_XSS.blackbox.    
+* Added QR8044-for_Log_Forging.blackbox for Log forging and associate QRs. This does not cover Debug Forging.
