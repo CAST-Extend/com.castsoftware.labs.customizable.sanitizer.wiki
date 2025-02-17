@@ -122,4 +122,7 @@ none
 
 ## Version 1.1.0 Release Notes
 *  Removes QR8410-for_persisted_XSS.blackbox and QR8482-for_XSS_through_API_request.blackbox because they are already managed by QR8408-for_reflected_XSS.blackbox.    
-* Added QR8044-for_Log_Forging.blackbox for Log forging and associate QRs. This does not cover Debug Forging.
+* Added QR8044-for_Log_Forging.blackbox.xml for Log forging and associate QRs. This does not cover Debug Forging.
+
+## Version 1.2.0 Release Notes
+* Added QR7746-for_LDAP_Injection.blackbox.xml for LDAP injection. Ready for use for MS AntiXSS release 4.2.x 
